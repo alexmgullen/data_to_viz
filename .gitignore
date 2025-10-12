@@ -1,1 +1,9 @@
+# exclude external dependencies
 node_modules
+
+# prevent minified 3rd party assets being included in the repo
+vendor
+
+# prevent minified css and javascript from being included in the repo
+js/*.min.js
+css/*.min.css
