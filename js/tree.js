@@ -35,6 +35,6 @@ function showTree(id){
         .transition()
         .style("opacity", 1)
         .duration(1000)
-        .delay(000)
+        .delay(0)
 
 }
