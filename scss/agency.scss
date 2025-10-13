@@ -7,8 +7,279 @@
 @import "navbar.scss";
 @import "masthead.scss";
 @import "services.scss";
-@import "portfolio.scss";
+@import "portfolio.scss"; 
 @import "timeline.scss";
 @import "team.scss";
 @import "contact.scss";
 @import "footer.scss";
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+/* CSS for the image caroussell (poster) */
+/** {box-sizing: border-box}
+    body {font-family: Verdana, sans-serif; margin:0}
+    .mySlides {display: none}
+    img {vertical-align: middle;}*/
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #69b3a2;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active,
+.dot:hover {
+  background-color: white;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+/*Tree Style*/
+
+.graphtypelogo:hover {
+  opacity: 0.5;
+}
+
+.graphtypelogo {
+  opacity: 1;
+}
+
+#NumCat {
+  color: red;
+}
+
+.astext {
+  background: none;
+  border: none;
+  font-weight: 900;
+  font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.mystory {
+  fill: #69b3a2;
+  font-size: 16px;
+  text-align: center;
+}
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* Customize the gallery of the portfolio section
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.captionPortfolio {
+  font-size: 12px;
+  padding: 8px;
+  margin: 0px;
+  text-align: center;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  display: none; /* Hide all elements by default */
+}
+
+/* The "show" class is added to the filtered elements */
+.show {
+  display: block;
+}
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* BUTTON TREE CHOICE
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.treeHead {
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 1);
+  border-radius: 25px;
+}
+
+.tree {
+  opacity: 0;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* TOOLTIP WITH DATA EXAMPLE
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.tooltip {
+  max-width: 510px;
+  padding: 3px 8px;
+  color: white;
+  text-align: center;
+  background-color: white;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+}
+
+.tooltip-inner {
+  max-width: 510px;
+  color: black;
+  background-color: white;
+  border-style: solid;
+  border-color: black;
+  border-width: 1px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* MISTAKE CAROUSSEL CUSTOM
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.carousel-control-next,
+.carousel-control-prev {
+  color: black;
+}
+
+.carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E");
+}
+
+.carousel-control-next-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 8 8'%3E%3Cpath d='M2.75 0l-1.5 1.5 2.5 2.5-2.5 2.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E");
+}
+
+.carousel-control-prev {
+  left: -121px;
+}
+.carousel-control-next {
+  right: -121px;
+}
+
+.mytextrelated {
+  text-transform: none;
+  font-weight: normal !important;
+  color: black;
+}
+
+.mytitlerelated {
+  margin: 10px 0 10px;
+  font-size: 14px;
+}
+
+.mybtnrelated {
+  height: 380px;
+  margin-top: 24px;
+  padding-top: 24px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* DROPDOWN BUTTON
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.dropdown-item {
+  margin-left: 30px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* PROMOTIONAL BANNER
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.promo-banner {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #ff007f,
+    #f01cf3
+  ); /* Simulating bg-purple-100 gradient */
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  padding: 10px 0;
+  font-size: 16px;
+  z-index: 1000;
+  font-weight: 300;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: 1px;
+  text-decoration: none !important;
+}
+
+.promo-banner:hover {
+  color: rgba(255, 255, 255, 1);
+  font-weight: 600;
+}
+
+.promo-banner-close-btn {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* LOST
+/* ------------------------------------------------------------------------------------------------------------------- */
+
+.cardtitle {
+  color: orange;
+  text-align: left;
+}
