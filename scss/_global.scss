@@ -1,4 +1,4 @@
-// Global styling for this template
+/* ---------- General ----------------- */
 body {
   overflow-x: hidden;
   @include body-font;
@@ -11,7 +11,7 @@ p {
 a {
   color: $primary;
   &:hover {
-    color: darken($primary, 10%);
+    color: $accent;
   }
 }
 
@@ -25,7 +25,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-weight: 700;
+  font-weight: 695;
   @include heading-font;
 }
 
@@ -40,7 +40,7 @@ section {
     font-size: 16px;
     font-weight: 400;
     font-style: italic;
-    margin-bottom: 75px;
+    margin-bottom: 45px;
     text-transform: none;
     @include serif-font;
   }
@@ -51,10 +51,10 @@ section {
   }
 }
 
-// Button Styles
+/* ---------- Button ----------------- */
 .btn {
   @include heading-font;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .btn-xl {
@@ -63,18 +63,46 @@ section {
 }
 
 .btn-primary {
-  background-color: $primary;
+  background-color: transparent;
   border-color: $primary;
+  color: $primary;
+  border-width: medium;
+  margin-top: 5px;
   &:active,
   &:focus,
   &:hover {
-    background-color: darken($primary, 7.5%) !important;
-    border-color: darken($primary, 7.5%) !important;
+    background-color: $primary !important;
+    border-color: $primary !important;
     color: white;
   }
   &:active,
   &:focus {
     box-shadow: 0 0 0 0.2rem rgba(254, 209, 55,.5) !important;
+  }
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border-color: $primary;
+  color: $primary;
+  border-width: small;
+  &:active,
+  &:focus,
+  &:hover {
+    background-color: $primary !important;
+    border-color: $primary !important;
+    color: white;
+  }
+  &:active,
+  &:focus {
+    background-color: $primary !important;
+  }
+  &:not(:disabled) { 
+    &:not(.disabled).active {
+    background-color: $primary !important;
+    border-color: $primary !important;
+    color: white
+    }
   }
 }
 
